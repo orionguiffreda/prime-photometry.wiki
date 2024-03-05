@@ -5,5 +5,3 @@ Here is the wiki of the PRIME telescope photometry pipeline!  Here will be pages
 ## Sections
 
 - Scripts: Most of the wiki will be about the scripts, how they function, what they produce, and how to use them.
-
-   sh
