@@ -7,7 +7,7 @@ Here is the wiki of the PRIME telescope photometry pipeline!  Here will be pages
 - Scripts: Most of the wiki will be about the scripts, how they function, what they produce, and how to use them.
 
 
-## Installation instructions for PRIME Pipeline (take from readme)
+## Installation instructions for PRIME Pipeline (taken from readme)
 
 ### Clone the repo
 
