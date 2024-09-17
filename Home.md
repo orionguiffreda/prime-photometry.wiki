@@ -4,7 +4,7 @@ Here is the wiki of the PRIME telescope photometry pipeline!  Here will be pages
 
 ## Sections
 
-- Scripts: Most of the wiki will be about the scripts, how they function, what they produce, and how to use them.  The pipeline itself will be run from either _master.py_ or _multi-master.py_.  For most use case scenarios and normal observations _multi-master.py_ is sufficient, though specific scenarios may require the greater number of knobs to turn given by _master.py_.  In any case, the sections on these scripts are the most important, though other script documentation is useful for knowing how the master scripts run.
+- Scripts: Most of the wiki will be about the scripts, how they function, what they produce, and how to use them.  The pipeline itself will be run from either _master.py_ or _multi-master.py_.  For most use case scenarios and normal observations _multi-master.py_ is sufficient, though specific scenarios may require the greater number of knobs to turn given by _master.py_.  In any case, the sections on these scripts are the most important, though other script documentation is useful for knowing how the master scripts run.  To begin to understand how to run things, I recommend first reading through _multi-master.py_ (utilized the most), then _master.py_, and finally the other scripts.
 
 
 ## Installation instructions for PRIME Pipeline (taken from initial readme)
