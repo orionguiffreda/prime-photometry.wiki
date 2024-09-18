@@ -9,7 +9,7 @@ To jump right into how to utilize the pipeline, examine the _master.py_ and _mul
 ### Scripts: 
 Most of the wiki will be about the scripts, how they function, what they produce, and how to use them.  
 
-* _Master_ & _Multi_master_: The pipeline itself will be run from either _master.py_ or _multi-master.py_.  For most use case scenarios and normal observations _multi-master.py_ is sufficient, though specific scenarios may require the greater number of knobs to turn given by _master.py_.  In any case, the sections on these scripts are the most important, though other script documentation is useful for knowing how the master scripts run.  To begin to understand how to run things, I recommend first reading through _multi-master.py_ (utilized the most), then _master.py_, and finally the other scripts.
+* Master & Multi_master: The pipeline itself will be run from either _master.py_ or _multi-master.py_.  For most use case scenarios and normal observations _multi-master.py_ is sufficient, though specific scenarios may require the greater number of knobs to turn given by _master.py_.  In any case, the sections on these scripts are the most important, though other script documentation is useful for knowing how the master scripts run.  To begin to understand how to run things, I recommend first reading through _multi-master.py_ (utilized the most), then _master.py_, and finally the other scripts.
 
 * Astrometry: This section details each of the 4 current astrometry scripts that can be used in the pipeline.
 
