@@ -2,7 +2,7 @@
 
 Here is the wiki of the PRIME telescope photometry pipeline!  Here will be pages of information on how to use the pipeline's scripts, how these scripts function, and other various things, such as recommended index and config files.  I'll try my best to explain everything about the pipeline, and will be updating new and current pages over time as functionality improves! 
 
-To jump right into how to utilize the pipeline, examine the _master.py_ and _multi_master.py_ scripts (as explained below!)
+To jump right into how to utilize the pipeline, examine the _master.py_ and _multi_master.py_ scripts section (as explained below!)
 
 ## Sections
 
