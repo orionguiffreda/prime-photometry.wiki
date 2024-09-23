@@ -2,7 +2,47 @@
 
 Here is the wiki of the PRIME telescope photometry pipeline!  Here will be pages of information on how to use the pipeline's scripts, how these scripts function, and other various things, such as recommended index and config files.  I'll try my best to explain everything about the pipeline, and will be updating new and current pages over time as functionality improves! 
 
-To jump right into how to utilize the pipeline, examine the _master.py_ and _multi_master.py_ scripts section (as explained below!)
+To jump right into how to utilize the pipeline, look at the Quick Start Guide below!  Then, for further information, examine the _master.py_ and _multi_master.py_ scripts section (as explained below!)
+
+## Quick Start Guide
+
+### Setting up Access
+
+To begin, if you're using the main pipeline on the PRIME computer, you'll need to access the computer via SSH or Microsoft Remote Desktop.  I personally use Remote Desktop, as it makes it easy for me to examine scripts, files, and results visually.  There is a Google Doc that details how to set up the VPN and access goddardpc01 (I won't link it here as it contains sensitive logins, but if you're in the PRIME ToO slack, it should be a bookmark under 'PRIME data retrieval').  Remember, the pipeline is stored on goddardpc01 specifically, so access that computer only.
+
+### Confirming an Observation
+
+Confirm that you can access goddardpc01.  Before we move to utilizing the pipeline itself, we should first confirm the observation we want to process.  It's good practice to verify that your observation target has been observed in the date and filter you think it is.  You can verify by checking the PRIME ramp log at the link below:
+
+http://www-ir.ess.sci.osaka-u.ac.jp/prime_staff/LOG/Ramp_LOG/
+
+Simply navigate to your date and search for your field and filter.
+
+For the purposes of this guide, let us assume a transient has been observed.  We'll use GRB240825a as an example.  This was observed by PRIME on 8/25/2024.  We have the date, now we need the field number (OBJNAME in the log).  If you're in the PRIME discord, you should be able to navigate to the _obs_request_ channel.  This is where observation request csvs are sent to the observers.  You can scroll until you find the csv titled 'GRB240825a.csv'.  Within this csv, you can find the *ObjectName* column.  This corresponds to the field on the observation grid that should be observed, and is the field number we need.  If you aren't currently in the PRIME discord, then the field number for this GRB is _field16359_.  
+
+Let's just try and process J band for the filter.  So now we have the necessary date, field, and filter.  Look at the corresponding log to determine if the information is accurate (the observation should be there!).  Once you've confirmed the observation was taken, we can move on.
+
+### Utilizing the Pipeline
+
+Now we can finally start using the pipeline!  Remote into goddardpc01 and open up WSL (it should be on the taskbar).  
+
+Currently, to get the pipeline ready for use, I utilize these commands:
+
+    conda activate prime-photometrus
+    cd /mnt/c/PycharmProjects/prime-photometry/photomitrus/
+    export PYTHONPATH=.
+
+Once you input these, we can use the script most often utilized in the pipeline: _multi_master.py_.  This allows the data download, processing, and stacking for 1 or more detectors (chips) all from a single command.  This script takes several fields (such as date, filter, etc.) as input, if you want detailed explanations of every argument, go to the Scripts section.
+
+We first need to determine what parent directory all the processing will take place in.  Preferably, it should be a new directory in the _/mnt/d/PRIME_photometry_test_files/_ path (this is where most observations are stored).  For the sake of this guide, let's make the directory:
+_/mnt/d/PRIME_photometry_test_files/pipeline_demo/_.
+
+Let's run the pipeline only on chip 2, to save time and disk space.  To run _multi_master.py_ on this observation, we should utilize the command:
+
+    python ./multi_master.py -shift -parent /mnt/d/PRIME_photometry_test_files/pipeline_demo/ -target field16539 -date 20240825 -filter J -chip 2
+
+Once you run this command, you'll notice the script is quite verbose in WSL.  This is good for monitoring progress.  
+
 
 ## Sections
 
