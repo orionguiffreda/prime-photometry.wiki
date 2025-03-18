@@ -1,4 +1,4 @@
-# InSPIRIT - Photometry Instruction and Basic Usage
+# InSPIRIT - Photometrus Photometry Instruction and Basic Usage
 
 ## Before using Photometry (Photometry.py)
 
