@@ -8,7 +8,7 @@ If _astromangle_new.py_ is used, then a further improvement is run using _astrom
 
 _astrometry.py_ is the final refinement, utilizing sextractor and scamp to generate improved astrometry for the purpose of stacking processed images.  Below, usage and info for both scripts is shown.
 
-## Astromangle_new.py 
+## Photometrus Astrom Angle (Astromangle_new.py) 
 
 This script uses the RA and DEC of the telescope's pointing, along with the default rotation offset to calculate the coordinates of the corners of the chip.  These corners are used with astropy to generate rough initial astrometry in the form of WCS.  The _CRPIX_ values from the initial solution is then slightly altered depending on the chip number for accuracy.  This WCS solution is generated and applied for each image in a given chip's observation.
 
@@ -28,7 +28,7 @@ Here is an example command in the setting of normal pipeline usage:
 
 The output files include renamed ramp files w/ initial astrometry, renamed from '*.ramp.fits' to '*.ramp.new'. 
 
-## Gen_astrometry.py 
+## Photometrus Astrom Net (Gen_astrometry.py) 
 
 This script utilizes a conda package of astrometry.net on input images, generating astrometry and creating new images with this astrometry in the header.  Before using this script, make sure you possess the right index files (as explained in the _master.py_ documentation).  In addition, if you cloned this repo, you'll have to change or remove '--backend-config' field from the functions.  The directory in this field should be the same as where 'astrometry.cfg' is located.  
 
@@ -56,7 +56,7 @@ Here is an example usage of the command, in the setting of normal pipeline usage
 
 The output files are new FITS files w/ WCS in the header, with the format '.ramp.new'.  It also outputs separate wcs files as '.ramp.wcs.'
 
-## Astrom_shift.py
+## Photometrus Astrom Shift (Astrom_shift.py)
 
 This script uses sextractor (w/ psfex) and astroquery to compare the source positions in a known catalog to source positions from a given image, correcting for a translation offset between them.  
 
@@ -104,7 +104,7 @@ Here is example usage of this command, in the setting of normal pipeline usage (
 
 The output files simply replace the initial files in the directory, using the same name.  Technically, the initial files are also preserved in a subdirectory called '/old/'.
 
-## Astrometry.py
+## Photometrus Astrom Astromatic (Astrometry.py)
 
 This script utilizes sextractor, generating source catalogues in FITS_LDAC format.  These catalogues have specific parameters which are then read and used by scamp, which in turn generates FITS header keywords in external header files, containing updated astrometric and photometric information.  The purpose of these external headers are to be utilized with swarp in image stacking, a later step.  _astrometry.py_ is located in a different folder (_/astrom/_) than the previous script, as it deals with a later step in the pipeline.  Keep this in mind when calling it from command line.
 
