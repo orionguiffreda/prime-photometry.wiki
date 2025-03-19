@@ -12,4 +12,4 @@
 
 # Other
 
-- [README](https://github.com/orionguiffreda/prime-photometry/edit/refactoring_cmd/README.md)
+- [README](https://github.com/orionguiffreda/prime-photometry/blob/refactoring_cmd/README.md)
