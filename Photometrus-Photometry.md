@@ -147,6 +147,10 @@ For _-plots_, the outputted mag comparison and residual plots will be PNGS with 
 
 Again, way too many plots for now.  To check photometry, I recommend examining the residual histogram (survey_C#_residual_plot_int_hist_NUM.png) and sigma-clipped WLS-fit histogram (survey_C#_WLS_fit_3sig_hist_plot_NUM.png) plots.
 
+During plot generation, a table of sigma-clipped residual statistics is also generated (including means, spreads, skews, and # of sources of 1 mag bins from 10 - 22 mag), with the format:
+
+> Resid_3-sig_Data_Band_C#_survey.csv
+
 Finally, for grb functionality, the .ecsv with the found source's (or sources') information will be named:
 
 > GRB-_filter_-Data-_survey_.ecsv or GRB_Multisource-_filter_-Data-_survey_.ecsv
