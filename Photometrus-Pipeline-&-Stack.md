@@ -1,8 +1,10 @@
 # InSPIRIT - Photometrus Pipeline Instruction & Basic Usage
 
-This .py file extends the functionality of _photometrus stack_, or _master.py_, to all 4 detector chips, along with including the data downloading step.  Essentially, through 1 command, one is able to download and process an entire observation in a specific band, producing stacked images for each chip.
+In this page I'll explain how both _photometrus pipeline_ and _photometrus stack_ work.  These master scripts are used to process and stack observations for PRIME.
 
 ## Using Photometrus Pipeline
+
+This .py file extends the functionality of _photometrus stack_, or _master.py_, to all 4 detector chips, along with including the data downloading step.  Essentially, through 1 command, one is able to download and process an entire observation in a specific band, producing stacked images for each chip.
 
 Before running this file, it's good practice to verify that your observation target has been observed in the date and filter you think it is.  You can verify by checking the ramp log at the link below:
 
