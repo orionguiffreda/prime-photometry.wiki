@@ -1,8 +1,9 @@
+- [Home](https://github.com/orionguiffreda/prime-photometry/wiki)
+
 # Scripts
 
 - [Photometrus Pipeline](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Pipeline)
 - [Photometrus Photometry](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Photometry)
-- [Photometrus Stack](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Pipeline)
 - [Astrometry Scripts](https://github.com/Oriohno/prime-photometry/blob/main/docs/Astrometry_Info.md)
 - [Stack.py](https://github.com/Oriohno/prime-photometry/blob/main/docs/Stack_Info.md)
 
