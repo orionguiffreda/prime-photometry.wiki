@@ -28,7 +28,7 @@ These are all the required arguments to fully process an observation!  Using the
 
 ## Pipeline-Specific Arguments
 
-- _-parent_ denotes a user-defined parent directory in which to place all the data products.  If not specified, it will default to a general format: _/PIPELINE_DEFAULT_DIR/field####_date/band/_.  
+- _-parent_ denotes a user-defined parent directory in which to place all the data products.  If not specified, it will default to a general format: _/PIPELINE_DEFAULT_DIR/target_date/band/_.  
 
 - _-rot_val_ **depreciated**
 
