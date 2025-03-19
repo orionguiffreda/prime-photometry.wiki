@@ -1,3 +1,5 @@
+# Welcome!
+
 - [Home](https://github.com/orionguiffreda/prime-photometry/wiki)
 
 # Scripts
