@@ -7,7 +7,7 @@
 - [Photometrus Full](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Full)
 - [Photometrus Pipeline & Stack](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Pipeline-&-Stack)
 - [Photometrus Photometry & Single_Photometry](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Photometry)
-- [Astrometry Scripts](https://github.com/Oriohno/prime-photometry/blob/main/docs/Astrometry_Info.md)
+- [Photometrus Astrom](https://github.com/orionguiffreda/prime-photometry/wiki/Photometrus-Astrom)
 - [Stack.py](https://github.com/Oriohno/prime-photometry/blob/main/docs/Stack_Info.md)
 
 # Other
